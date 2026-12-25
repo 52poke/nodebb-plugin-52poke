@@ -1,20 +1,5 @@
-nodebb-plugin-md5-password
-==========================
+# Legacy password migration for NodeBB
 
-[![NPM version](https://img.shields.io/npm/v/nodebb-plugin-md5-password.svg)](https://npmjs.org/package/nodebb-plugin-md5-password)
+Enable this plugin on NodeBB 4.17.3 or later in the 4.x series for accounts imported with bcrypt hashes of hexadecimal MD5 digests. The normal NodeBB login checks run first. On a successful legacy login the plugin replaces the stored hash with NodeBB’s current password format. Accounts already marked `password:shaWrapped` use the normal verifier only.
 
-A [NodeBB](https://github.com/NodeBB/NodeBB) plugin to support login of users imported from ancient forum softwares saving password in plain md5.
-
-## Installation
-
-Run this command to install the plugin and restart your NodeBB instance.
-
-```bash
-npm install nodebb-plugin-md5-password
-```
-
-## Notice
-
-Remember the password should no longer store in plain md5 after imported to NodeBB, the md5 hash should be encrypted via the internal encryption (bcrypt) of NodeBB.
-
-Please destroy your original user data from ancient forum softwares after the migration be done.
+The plugin wraps `User.isPasswordCorrect` at startup. Restart NodeBB after disabling it. Raw MD5 hashes are unsupported.

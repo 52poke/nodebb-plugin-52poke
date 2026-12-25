@@ -1,6 +1,9 @@
 {
-    "library": "md5-password.js",
-    "hooks": [
-        { "hook": "action:nodebb.ready", "method": "hookCompare" }
-    ]
+  "id": "nodebb-plugin-md5-password",
+  "hooks": [
+    {
+      "hook": "static:app.load",
+      "method": "init"
+    }
+  ]
 }
