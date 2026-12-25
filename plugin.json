@@ -1,9 +1,25 @@
 {
-  "id": "nodebb-plugin-md5-password",
+  "id": "nodebb-plugin-52poke",
   "hooks": [
     {
       "hook": "static:app.load",
       "method": "init"
+    },
+    {
+      "hook": "filter:search.query",
+      "method": "search.chinese",
+      "priority": 20
+    },
+    {
+      "hook": "filter:search.indexMessages",
+      "method": "search.messages"
+    },
+    {
+      "hook": "filter:email.cancel",
+      "method": "mail"
     }
+  ],
+  "scss": [
+    "style.scss"
   ]
 }

@@ -2,7 +2,6 @@
 
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const plugin = require('./md5-password');
 
 test('only a verified legacy login upgrades the hash and clears attempts', async (t) => {
 	const fields = { password: 'old-hash', 'password:shaWrapped': 0 };
@@ -21,6 +20,7 @@ test('only a verified legacy login upgrades the hash and clears attempts', async
 		'./src/password': { compare },
 	};
 	global.nodebb = { require: name => modules[name] };
+	const plugin = require('.');
 	t.after(() => { delete global.nodebb; });
 	const original = user.isPasswordCorrect;
 	await plugin.init();

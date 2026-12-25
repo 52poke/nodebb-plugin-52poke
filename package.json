@@ -1,27 +1,17 @@
 {
-  "name": "nodebb-plugin-md5-password",
+  "name": "nodebb-plugin-52poke",
   "version": "2.0.0",
-  "description": "Upgrade legacy bcrypt-wrapped MD5 passwords on successful login.",
-  "main": "md5-password.js",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/mudkipme/nodebb-plugin-md5-password.git"
-  },
-  "keywords": [
-    "nodebb"
-  ],
-  "author": "Mudkip",
+  "private": true,
+  "description": "52Poké Forums integrations for NodeBB 4 and Harmony",
   "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/mudkipme/nodebb-plugin-md5-password/issues"
-  },
-  "homepage": "https://github.com/mudkipme/nodebb-plugin-md5-password#readme",
+  "main": "library.js",
   "nbbpm": {
     "compatibility": "^4.17.3"
   },
   "engines": {
     "node": ">=22.12"
   },
+  "author": "Mudkip",
   "scripts": {
     "test": "node --test"
   }
