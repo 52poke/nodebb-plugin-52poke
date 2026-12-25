@@ -1,7 +1,6 @@
 {
   "name": "nodebb-plugin-52poke",
   "version": "2.0.0",
-  "private": true,
   "description": "52Poké Forums integrations for NodeBB 4 and Harmony",
   "license": "MIT",
   "main": "library.js",
@@ -14,5 +13,20 @@
   "author": "Mudkip",
   "scripts": {
     "test": "node --test"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/52poke/nodebb-plugin-52poke.git"
+  },
+  "homepage": "https://github.com/52poke/nodebb-plugin-52poke#readme",
+  "bugs": {
+    "url": "https://github.com/52poke/nodebb-plugin-52poke/issues"
+  },
+  "files": [
+    "library.js",
+    "md5-password.js",
+    "plugin.json",
+    "search.js",
+    "style.scss"
+  ]
 }
